@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f59">
+  <title>E-Manajemen | UPTD Puskesmas Pangkalbalam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><span>✚</span></div>
+      <div class="brand-title">E-Manajemen</div>
+      <div class="brand-sub">UPTD Puskesmas<br>Pangkalbalam</div>
+    </div>
+    <nav class="side-nav" aria-label="Navigasi utama">
+      <button class="nav-item active" data-page="Dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></button>
+      <button class="nav-item" data-page="Administrasi Umum"><span class="nav-icon">▣</span><span>Administrasi Umum</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Surat Menyurat"><span class="nav-icon">✉</span><span>Surat Menyurat</span><span class="nav-badge">3</span></button>
+      <button class="nav-item" data-page="Notulensi & Rapat"><span class="nav-icon">▤</span><span>Notulensi &amp; Rapat</span></button>
+      <button class="nav-item" data-page="Akreditasi"><span class="nav-icon">★</span><span>Akreditasi</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Kepegawaian"><span class="nav-icon">♟</span><span>Kepegawaian</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Kinerja & Program"><span class="nav-icon">☑</span><span>Kinerja &amp; Program</span></button>
+      <button class="nav-item" data-page="Keuangan"><span class="nav-icon">＄</span><span>Keuangan</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Aset & BMN"><span class="nav-icon">♙</span><span>Aset &amp; BMN</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Kearsipan Digital"><span class="nav-icon">▰</span><span>Kearsipan Digital</span></button>
+      <button class="nav-item" data-page="Pelaporan"><span class="nav-icon">▤</span><span>Pelaporan</span><span class="chevron">⌄</span></button>
+      <button class="nav-item" data-page="Pengaturan"><span class="nav-icon">⚙</span><span>Pengaturan</span><span class="chevron">⌄</span></button>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="footer-symbol">💚</div>
+      <strong>Puskesmas Maju</strong>
+      <b>Pelayanan Berkualitas</b>
+      <span>Masyarakat Sehat</span>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+      <img src="assets/avatar.jpg" class="avatar" alt="Foto profil petugas">
+      <div class="welcome"><span>Selamat Datang,</span><strong>Bapak Daniel</strong><small>Petugas Tata Usaha</small></div>
+      <div class="topbar-spacer"></div>
+      <div class="datebox"><span class="calendar-icon">▦</span><div><b id="currentDate">Senin, 10 November 2025</b><small id="currentTime">09:24 WIB</small></div></div>
+      <div class="top-divider"></div>
+      <button class="top-action" id="notificationBtn" title="Notifikasi">♧<i>3</i></button>
+      <div class="top-divider"></div>
+      <button class="logout" id="logoutBtn">⇥ <span>Keluar</span></button>
+    </header>
+
+    <section id="dashboardPage" class="page dashboard-page">
+      <div class="hero"><img src="assets/hero-puskesmas.jpg" alt="Banner E-Manajemen UPTD Puskesmas Pangkalbalam"></div>
+
+      <section class="stats-grid">
+        <button class="stat-card stat-blue" data-page="Surat Menyurat"><span class="stat-icon">▤</span><span class="stat-copy"><b>Surat Keluar</b><small>(Tahun Ini)</small><strong>248 <em>↑ 12%</em></strong></span><span class="stat-arrow">➜</span></button>
+        <button class="stat-card stat-green" data-page="Notulensi & Rapat"><span class="stat-icon">▦</span><span class="stat-copy"><b>Notulensi Lokmin</b><small>(Tahun Ini)</small><strong>4 <em>↑ 100%</em></strong></span><span class="stat-arrow">➜</span></button>
+        <button class="stat-card stat-orange" data-page="Akreditasi"><span class="stat-icon">✿</span><span class="stat-copy"><b>Progress Akreditasi</b><small>(Standar)</small><strong>92.5%</strong><span class="mini-progress"><i></i></span></span><span class="stat-arrow">➜</span></button>
+        <button class="stat-card stat-purple" data-page="Kinerja & Program"><span class="stat-icon">♟</span><span class="stat-copy"><b>Program Kesehatan</b><small>(Terpantau)</small><strong>12</strong></span><span class="stat-arrow">➜</span></button>
+      </section>
+
+      <div class="section-heading"><span>🚀</span><h2>Menu Cepat</h2></div>
+      <section class="quick-grid">
+        <button class="quick-card quick-a" data-action="surat"><span>➤</span><b>Buat<br>Surat Keluar</b></button>
+        <button class="quick-card quick-b" data-page="Surat Menyurat"><span>▤</span><b>Lihat<br>Nomor Surat</b></button>
+        <button class="quick-card quick-c" data-action="notulensi"><span>♟</span><b>Notulensi<br>Lokmin</b></button>
+        <button class="quick-card quick-d" data-page="Kinerja & Program"><span>▦</span><b>Agenda<br>Kegiatan</b></button>
+        <button class="quick-card quick-e" data-page="Akreditasi"><span>▥</span><b>Laporan<br>Akreditasi</b></button>
+        <button class="quick-card quick-f" data-page="Kearsipan Digital"><span>▰</span><b>Arsip<br>Dokumen</b></button>
+        <button class="quick-card quick-g" data-page="Aset & BMN"><span>⬡</span><b>Manajemen<br>Aset</b></button>
+        <button class="quick-card quick-h" data-page="Kinerja & Program"><span>⌁</span><b>Monitoring<br>Program</b></button>
+        <button class="quick-card quick-i" data-page="Pengaturan"><span>⚙</span><b>Pengaturan<br>Sistem</b></button>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel surat-panel">
+          <div class="panel-head blue-head"><b>Surat Keluar Terbaru</b><button data-page="Surat Menyurat">Lihat Semua →</button></div>
+          <table><thead><tr><th>No. Surat</th><th>Tanggal</th><th>Perihal</th><th>Status</th></tr></thead>
+            <tbody id="letterRows">
+              <tr><td>SK.0001/PKM/XI/2025</td><td>10/11/2025</td><td>Permohonan Data Program Kesehatan</td><td><span class="status sent">Terkirim</span></td></tr>
+              <tr><td>SK.0002/PKM/XI/2025</td><td>08/11/2025</td><td>Undangan Lokmin Triwulan IV</td><td><span class="status sent">Terkirim</span></td></tr>
+              <tr><td>SK.0003/PKM/XI/2025</td><td>06/11/2025</td><td>Permintaan Barang K3</td><td><span class="status process">Diproses</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="panel minutes-panel">
+          <div class="panel-head purple-head"><b>Notulensi Lokmin Terbaru</b><button data-page="Notulensi & Rapat">Lihat Semua →</button></div>
+          <table><thead><tr><th>Tanggal</th><th>Topik</th><th>Peserta</th><th></th></tr></thead>
+            <tbody><tr><td>06/11/2025</td><td>Evaluasi Kinerja Triwulan III</td><td>Lintas Sektor (42 org)</td><td><span class="pdf">PDF</span></td></tr>
+            <tr><td>01/08/2025</td><td>Peningkatan Cakupan Imunisasi</td><td>Lintas Sektor (38 org)</td><td><span class="pdf">PDF</span></td></tr>
+            <tr><td>30/05/2025</td><td>Persiapan Akreditasi</td><td>Tim Mutu (35 org)</td><td><span class="pdf">PDF</span></td></tr></tbody>
+          </table>
+        </article>
+        <article class="panel accreditation-panel">
+          <div class="panel-head green-head"><b>▣ Progress Akreditasi</b></div>
+          <div class="accreditation-body">
+            <div class="donut"><div><strong>92.5<small>%</small></strong><span>Sangat Baik</span></div></div>
+            <ul><li>Standar Manajemen</li><li>Standar UKM</li><li>Standar UKP</li><li>Standar PPI</li><li>Standar Mutu</li></ul>
+          </div>
+          <div class="target-note">✔ &nbsp; Target Akreditasi : 95%<br><span>Status : On Track</span></div>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel agenda-panel">
+          <div class="panel-head blue-head"><b>Agenda Kegiatan Mendatang</b><button data-page="Kinerja & Program">Lihat Semua →</button></div>
+          <div class="agenda-content"><div class="date-tile"><small>NOV</small><b>12</b></div><div><strong>Lokmin Triwulan IV</strong><p>◷ &nbsp;08.00 WIB</p><p>♦ &nbsp;Ruang Pertemuan Puskesmas</p></div></div>
+        </article>
+        <article class="panel activity-panel">
+          <div class="panel-head blue-head"><b>Aktivitas Terbaru</b><button data-page="Pelaporan">Lihat Semua →</button></div>
+          <ul class="activity-list"><li><i class="dot teal"></i>Surat keluar No. SK.0001/PKM/XI/2025 berhasil dibuat <time>09:10</time></li><li><i class="dot green"></i>Notulensi Lokmin Triwulan IV diunggah <time>08:45</time></li><li><i class="dot yellow"></i>Data Akreditasi diperbarui oleh Tim Mutu <time>08:20</time></li></ul>
+        </article>
+        <article class="innovation-card"><div class="bulb">💡</div><div><h3>Inovasi untuk<br>Pelayanan Lebih Baik</h3><p>E-Manajemen hadir untuk mendukung tata kelola Puskesmas yang lebih efektif dan efisien.</p><button id="innovationBtn">Terus Berinovasi&nbsp; →</button></div><div class="laptop">▱<span>↗</span></div></article>
+      </section>
+    </section>
+
+    <section id="modulePage" class="page module-page hidden">
+      <div class="module-title-row"><div><p class="eyebrow">E-MANAJEMEN / <span id="crumb">MODUL</span></p><h1 id="moduleTitle">Administrasi</h1><p id="moduleDescription">Kelola data dan dokumen Puskesmas dalam satu tempat.</p></div><button class="primary-btn" id="moduleAction">＋ Tambah Data</button></div>
+      <div class="module-summary" id="moduleSummary"></div>
+      <div class="module-toolbar"><input id="moduleSearch" type="search" placeholder="Cari data berdasarkan kata kunci..."><select id="moduleFilter"><option value="">Semua status</option><option>Lengkap</option><option>Proses</option><option>Belum</option></select></div>
+      <div class="panel module-table-panel"><div class="panel-head blue-head"><b id="tableHeading">Daftar Data</b><button id="exportBtn">Unduh CSV ↓</button></div><div class="table-wrap"><table><thead id="moduleThead"></thead><tbody id="moduleTbody"></tbody></table></div></div>
+      <div class="module-hint"> <b>Catatan:</b> Tampilan ini merupakan prototipe front-end. Data contoh tersimpan pada browser selama sesi penggunaan dan belum terhubung ke server/database.</div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop hidden" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header"><div><span class="eyebrow">E-MANAJEMEN PUSKESMAS</span><h2 id="modalTitle">Tambah Data</h2></div><button class="close-modal" id="closeModal">×</button></div>
+    <form id="entryForm"><div id="modalFields" class="form-grid"></div><div class="modal-footer"><button type="button" class="secondary-btn" id="cancelModal">Batal</button><button class="primary-btn" type="submit">Simpan Data</button></div></form>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
